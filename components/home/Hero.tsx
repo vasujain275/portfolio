@@ -184,17 +184,13 @@ export function Hero() {
                   <span>cat skills.txt</span>
                 </div>
                 <div className="text-secondary pl-4 leading-relaxed">
-                  Languages: Java, Go, Python, TypeScript
+                  Languages: Go, Python, Java, TypeScript, SQL, Shell, Dart, Nix
                   <br />
-                  Backend: Spring Boot, Express.js, FastAPI, Gin
+                  Frameworks: Spring Boot, FastAPI, Chi, Flutter, React, LangChain, LangGraph
                   <br />
-                  DevOps: Docker, K8s, AWS, GitHub Actions
+                  DevOps: Docker, K8s, AWS, GitHub Actions, Ansible, Caddy, NixOS
                   <br />
-                  AI: LangChain, LangGraph, RAG
-                  <br />
-                  Databases: PostgreSQL, MongoDB, Redis, Neo4j
-                  <br />
-                  Tools: Linux, Neovim, Zed, Git, Bruno
+                  Databases: PostgreSQL, MySQL, MongoDB, Redis, Qdrant, Neo4j, SQLite
                 </div>
                 <div className="flex items-center space-x-2">
                   <span className="text-primary">$</span>

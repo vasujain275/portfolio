@@ -20,27 +20,27 @@ export default function Home() {
             </p>
             <div className="grid grid-cols-2 gap-6">
               <div className="space-y-3">
-                <div className="font-semibold text-lg">Backend</div>
+                <div className="font-semibold text-lg">DevOps &amp; Cloud</div>
                 <div className="text-muted-foreground leading-relaxed">
-                  Java, Go, TypeScript, Python, Spring Boot, FastAPI
+                  Docker, Kubernetes, AWS, GitHub Actions, Ansible, Caddy, NixOS
                 </div>
               </div>
               <div className="space-y-3">
-                <div className="font-semibold text-lg">DevOps</div>
+                <div className="font-semibold text-lg">Languages</div>
                 <div className="text-muted-foreground leading-relaxed">
-                  Docker, Kubernetes, AWS, CI/CD, GitHub Actions
+                  Go, Python, Java, TypeScript, SQL, Shell, Dart, Nix
                 </div>
               </div>
               <div className="space-y-3">
-                <div className="font-semibold text-lg">AI/ML</div>
+                <div className="font-semibold text-lg">Frameworks</div>
                 <div className="text-muted-foreground leading-relaxed">
-                  LangChain, RAG, Vector DBs, Qdrant, LangGraph
+                  Spring Boot, FastAPI, Chi, Flutter, React, LangChain, LangGraph
                 </div>
               </div>
               <div className="space-y-3">
-                <div className="font-semibold text-lg">Frontend</div>
+                <div className="font-semibold text-lg">Databases</div>
                 <div className="text-muted-foreground leading-relaxed">
-                  React, TypeScript, shadcn/ui, Vite, Zustand
+                  PostgreSQL, MySQL, MongoDB, Redis, Qdrant, Neo4j, SQLite
                 </div>
               </div>
             </div>
