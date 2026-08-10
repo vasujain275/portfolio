@@ -47,23 +47,23 @@ export const experience: Experience[] = [
 
 export const skills: Skill[] = [
   // Languages
-  { name: "Java", category: "languages", proficiency: 90, icon: "SiOpenjdk" },
   { name: "Go", category: "languages", proficiency: 85, icon: "SiGo" },
   { name: "Python", category: "languages", proficiency: 90, icon: "SiPython" },
+  { name: "Java", category: "languages", proficiency: 90, icon: "SiOpenjdk" },
   { name: "TypeScript", category: "languages", proficiency: 85, icon: "SiTypescript" },
   { name: "SQL", category: "languages", proficiency: 80, icon: "SiPostgresql" },
+  { name: "Shell", category: "languages", proficiency: 85, icon: "SiGnubash" },
+  { name: "Dart", category: "languages", proficiency: 75, icon: "SiDart" },
+  { name: "Nix", category: "languages", proficiency: 65, icon: "SiNixos" },
 
   // Frameworks (Backend)
   { name: "Spring Boot", category: "backend", proficiency: 90, icon: "SiSpringboot" },
-  { name: "Express.js", category: "backend", proficiency: 85, icon: "SiExpress" },
   { name: "FastAPI", category: "backend", proficiency: 85, icon: "SiFastapi" },
-  { name: "Gin", category: "backend", proficiency: 80, icon: "SiGin" },
+  { name: "Chi", category: "backend", proficiency: 80, icon: "SiGo" },
 
   // Frameworks (Frontend)
   { name: "React", category: "frontend", proficiency: 85, icon: "SiReact" },
-  { name: "Next.js", category: "frontend", proficiency: 80, icon: "SiNextdotjs" },
-  { name: "shadcn/ui", category: "frontend", proficiency: 85, icon: "SiShadcnui" },
-  { name: "Tailwind CSS", category: "frontend", proficiency: 85, icon: "SiTailwindcss" },
+  { name: "Flutter", category: "frontend", proficiency: 80, icon: "SiFlutter" },
 
   // AI
   { name: "LangChain", category: "ai", proficiency: 85, icon: "SiLangchain" },
@@ -81,18 +81,11 @@ export const skills: Skill[] = [
   // Databases
   { name: "PostgreSQL", category: "database", proficiency: 85, icon: "SiPostgresql" },
   { name: "MySQL", category: "database", proficiency: 85, icon: "SiMysql" },
-  { name: "SQLite", category: "database", proficiency: 80, icon: "SiSqlite" },
   { name: "MongoDB", category: "database", proficiency: 80, icon: "SiMongodb" },
-  { name: "Neo4j", category: "database", proficiency: 70, icon: "SiNeo4j" },
   { name: "Redis", category: "database", proficiency: 75, icon: "SiRedis" },
   { name: "Qdrant", category: "database", proficiency: 70, icon: "SiElasticsearch" },
-
-  // Tools
-  { name: "Linux", category: "tools", proficiency: 90, icon: "SiLinux" },
-  { name: "Neovim", category: "tools", proficiency: 85, icon: "SiNeovim" },
-  { name: "Zed", category: "tools", proficiency: 80, icon: "SiZedindustries" },
-  { name: "Git", category: "tools", proficiency: 90, icon: "SiGit" },
-  { name: "Bruno", category: "tools", proficiency: 85, icon: "SiBruno" },
+  { name: "Neo4j", category: "database", proficiency: 70, icon: "SiNeo4j" },
+  { name: "SQLite", category: "database", proficiency: 80, icon: "SiSqlite" },
 ];
 
 export const getSkillsByCategory = (category: string) => {
